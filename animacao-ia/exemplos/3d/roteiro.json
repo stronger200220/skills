@@ -1,0 +1,16 @@
+{
+  "titulo": "Como a água chega na sua torneira?",
+  "formato": "vertical", "voz": "Maria", "velocidade": 1.2, "musica": "calmo",
+  "cenas": [
+    { "id": "gancho", "fala": "Quando você abre a torneira, quem empurra a água até a sua casa?",
+      "sons": [{ "som": "agua", "em": "torneira" }, { "som": "pop", "em": "empurra" }] },
+    { "id": "captacao", "fala": "Primeiro, uma bomba puxa a água de um rio ou represa.",
+      "sons": [{ "som": "impacto", "em": "bomba" }, { "som": "agua", "em": "puxa" }] },
+    { "id": "tratamento", "fala": "Na estação, a sujeira vai para o fundo. Depois, a água é filtrada e recebe cloro.",
+      "sons": [{ "som": "subida", "em": "sujeira" }, { "som": "pop", "em": "filtrada" }, { "som": "ding", "em": "cloro" }] },
+    { "id": "caixa", "fala": "Agora vem o truque: ela sobe para um reservatório bem alto. De lá, a gravidade faz a força!",
+      "sons": [{ "som": "subida", "em": "sobe" }, { "som": "impacto", "em": "gravidade" }] },
+    { "id": "final", "fala": "Ou seja: muitas vezes, quem empurra a água é o peso dela mesma. Você imaginava? Comenta aqui!",
+      "sons": [{ "som": "agua", "em": "peso" }, { "som": "ding", "em": "Comenta" }] }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "titulo": "Por que o céu é azul?",
+  "formato": "vertical", "voz": "Daniel", "velocidade": 1.15, "musica": "alegre",
+  "cenas": [
+    { "id": "gancho", "fala": "O céu é azul, mas a luz do Sol é branca. Então, de onde vem esse azul?",
+      "sons": [{ "som": "pop", "em": "azul" }, { "som": "pop", "em": "branca" }, { "som": "erro", "em": "onde" }] },
+    { "id": "mistura", "fala": "A luz branca é uma mistura de cores. Dentro dela tem vermelho, amarelo, verde e azul.", "transicao": "circulo",
+      "sons": [{ "som": "subida", "em": "mistura" }, { "som": "pop", "em": "vermelho" }, { "som": "pop", "em": "amarelo" }, { "som": "pop", "em": "verde" }, { "som": "ding", "em": "azul" }] },
+    { "id": "espalha", "fala": "Quando ela bate no ar, o vermelho quase passa direto. Já o azul se espalha para todo lado!",
+      "sons": [{ "som": "whoosh", "em": "vermelho" }, { "som": "impacto", "em": "espalha" }] },
+    { "id": "tarde", "fala": "No fim da tarde, a luz atravessa muito mais ar. O azul se perde no caminho, e sobra o laranja.", "transicao": "fusao",
+      "sons": [{ "som": "ding", "em": "laranja" }] },
+    { "id": "final", "fala": "Ou seja: o pôr do sol é a luz que sobrou. Você já sabia? Comenta aqui!", "transicao": "circulo",
+      "sons": [{ "som": "pop", "em": "sol" }, { "som": "ding", "em": "Comenta" }] }
+  ]
+}

@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>render</title><script type="module">
+const post=(u,b)=>fetch(u,{method:'POST',body:b});
+addEventListener('error',e=>post('/erro',e.message+' @ '+e.filename+':'+e.lineno));
+addEventListener('unhandledrejection',e=>post('/erro',String(e.reason?.stack||e.reason)));
+const {principal}=await import('/motor/motor.js'); await principal();
+</script>
