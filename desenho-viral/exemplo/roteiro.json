@@ -1,0 +1,28 @@
+{
+  "titulo": "Ele pediu para derreter o sorvete",
+  "formato": "vertical", "musica": "calmo", "transicao": "corte", "pausa": 0.14,
+  "legenda": { "y": 0.8, "tam": 82 },
+  "elenco": {
+    "tito":   { "voz": "Daniel", "tom": 1.0, "velocidade": 1.15 },
+    "menino": { "voz": "Maria", "tom": 1.55, "velocidade": 1.25 },
+    "moca":   { "voz": "Maria", "tom": 0.95, "velocidade": 1.2 },
+    "vovo":   { "voz": "Daniel", "tom": 0.65, "velocidade": 0.98 }
+  },
+  "cenas": [
+    { "id": "gancho", "quem": "menino", "fala": "Moço, derrete o meu sorvete!", "sons": [{ "som": "whoosh", "em": 0.05 }, { "som": "impacto", "em": 0.5 }] },
+    { "id": "maluco", "quem": "moca", "fala": "Ele ficou maluco?" },
+    { "id": "quanto", "quem": "tito", "fala": "Derreter quanto?" },
+    { "id": "tudo", "quem": "menino", "fala": "Tudo! E rápido!" },
+    { "id": "bate", "minimo": 1.5, "sons": [{ "som": "clique", "em": 0.05 }, { "som": "subida", "em": 0.15 }] },
+    { "id": "desperdicio", "quem": "moca", "fala": "Moço, isso é um desperdício!" },
+    { "id": "motivo", "quem": "menino", "fala": "É pro meu vô. Ele só consegue tomar de canudinho." },
+    { "id": "silencio", "minimo": 1.2 },
+    { "id": "canudo", "quem": "tito", "fala": "Então bora levar pra ele.", "sons": [{ "som": "pop", "em": "bora" }] },
+    { "id": "gole", "minimo": 1.9, "transicao": "deslizar", "sons": [{ "som": "agua", "em": 0.5 }] },
+    { "id": "gosto", "quem": "vovo", "fala": "Esse gosto. Eu conheço!", "sons": [{ "som": "ding", "em": "conheço" }] },
+    { "id": "receita", "quem": "vovo", "fala": "Essa receita é minha." },
+    { "id": "foto", "quem": "tito", "fala": "É o senhor na foto?", "sons": [{ "som": "whoosh", "em": 0 }, { "som": "impacto", "em": "foto" }] },
+    { "id": "chefe", "quem": "tito", "fala": "Bem-vindo de volta, chefe!", "sons": [{ "som": "ding", "em": "chefe" }] },
+    { "id": "retrato", "minimo": 2.2, "transicao": "flash", "sons": [{ "som": "camera", "em": 0 }] }
+  ]
+}
